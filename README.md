@@ -125,6 +125,7 @@ In the swiftly evolving landscape of artificial intelligence, Large Language Mod
 - [2026/04] **Beyond Offline A/B Testing: Context-Aware Agent Simulation for Recommender System Evaluation** *Nicolas Bougie (Woven by Toyota) et al. arXiv.* [[paper](https://arxiv.org/abs/2604.09549)]
 - [2026/07] **CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents** *Nicolas Bougie (Woven by Toyota) et al. arXiv.* [[paper](https://arxiv.org/abs/2608.16897)]
 - [2026/10] **Who Presses the Button? Pressure, Not Framing or the Human Cost, Drives Nuclear Escalation in Language-Model Agents.** *Kyle Clouthier (Clouthier Simulation Labs). Zenodo.* [[paper](https://doi.org/10.5281/zenodo.23452303)] [[project page](https://secondstrike.io/midnight)]
+- [2026/12] **WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?** *Yuxuan Zhang et al. (TIGER-AI-Lab).* [[project page](https://website-bench.com/)] [[code](https://github.com/TIGER-AI-Lab/WebsiteBench)]
 -----------------------------------
 
 #### Multimodal
