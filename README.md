@@ -83,6 +83,7 @@ In the swiftly evolving landscape of artificial intelligence, Large Language Mod
 ----------------------------
 
 #### Agent
+- [2026/12] **WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?** *TIGER-AI-Lab.* [[project page](https://github.com/TIGER-AI-Lab/WebsiteBench)] [[website](https://website-bench.com/)] [[dataset](https://huggingface.co/datasets/TIGER-Lab/WebsiteBench)]
 - [2026/12] **Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?** *Lang Gao et al. arXiv.* [[paper](https://arxiv.org/abs/2612.04093)] [[project page](https://github.com/HeartyHaven/Bench-DoReMi)]
 - [2026/11] **Handel: Who Negotiates Best? LLM Agents, Bots and a Self-Play RL Agent in a Property-Trading Board Game.** *zorzalabs (independent).* [[project page](https://github.com/zorzalabs/handel)] [[website](https://zorzalabs.github.io/handel/)]
 - [2026/11] **Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI Bench).** *Mengxiao Wang et al. arXiv.* [[paper](https://arxiv.org/abs/2611.26553)] [[project page](https://github.com/jackson-cmd/rogue-ai-bench)] [[website](https://jackson-cmd.github.io/rogue-ai-bench/)] [[dataset](https://huggingface.co/datasets/jacksonwangpro1/rogue-ai-bench)]
